@@ -1,4 +1,4 @@
-institution,label,city,institution_state,inst_level,statefips
+﻿institution,label,city,institution_state,inst_level,statefips
 1,Institutions in New England Division,,,D,
 2,Institutions in Middle Atlantic Division,,,D,
 3,Institutions in East North Central Division,,,D,
@@ -15634,7 +15634,7 @@ institution,label,city,institution_state,inst_level,statefips
 00311402,Firelands Regional Medical Center - School of Radiologic Technology,Sandusky,OH,I,39
 00311500,Rabbinical College of Telshe,Wickliffe,OH,I,39
 00311600,University of Rio Grande,Rio Grande,OH,I,39
-00311601,University of Rio Grande - Rio Grande Community College,Rio Grande,OH,I,39
+00311601,Rio Grande Community College,Rio Grande,OH,I,39
 00311602,University of Rio Grande - Meigs Center,Pomeroy,OH,I,39
 00311603,University of Rio Grande - Chillicothe Graduate Site,Chillicothe,OH,I,39
 00311604,University of Rio Grande - Hamilton Graduate Site,Hamilton,OH,I,39
@@ -27772,7 +27772,7 @@ institution,label,city,institution_state,inst_level,statefips
 00763201,University of Bristol - Faculty of Medicine and Dentistry,Bristol,,I,
 00763202,University of Bristol - Department of Clinical and Veterinary Science,Langford,,I,
 00763300,Temple University Tyler School of Arts,Cheltenham,PA,I,42
-00763500,Connecticut State Community College,Hartford,CT,I,09
+00763500,Capital Community College,Hartford,CT,I,09
 00763501,Connecticut State Community College - Asnuntuck Campus,Enfield,CT,I,09
 00763502,Connecticut State Community College - MacDougall-Walker CI,Suffield,CT,I,09
 00763503,Connecticut State Community College - Osborn CI,Somers,CT,I,09
@@ -28654,7 +28654,7 @@ institution,label,city,institution_state,inst_level,statefips
 00830401,Scottsdale Community College - Business Institute,Scottsdale,AZ,I,04
 00830800,Cecil College,North East,MD,I,24
 00830801,Cecil College - Elkton Station,Elkton,MD,I,24
-00831000,Auburn University Montgomery,Montgomery,AL,I,01
+00831000,Auburn University at Montgomery,Montgomery,AL,I,01
 00831001,Auburn University Montgomery,Huntsville,AL,I,01
 00831500,Kodiak Community College,Kodiak,AK,I,02
 00831600,Des Moines Area Community College Ankeny,Ankeny,IA,I,19
