@@ -20,6 +20,7 @@ Please write us at link:mailto:ces.qwi.feedback@census.gov?subject=LEHD_Schema[c
 - Update to CIPCODEs for 2026Q4, adding 49.0109. 
 - Remove the unused "XX" CIPCODEs
 - Update institution labels
+- Updated to 2026 geography - shapefiles and labels
 
 == V4.14.1
 

@@ -140,27 +140,22 @@ geography,label,geo_level
 3748980,"Wilson, NC",M
 3749180,"Winston-Salem, NC",M
 3799999,"Nonmetropolitan, nonmicropolitan, NC",M
-37000001,"01 NE Workforce Investment Consortium WDB",W
-37000005,"05 Cape Fear SDA Job Training Consortium WDB",W
-37000007,"07 Capital Area Workforce Development WDB",W
-37000009,"09 Durham Service Delivery Area WDB",W
-37000011,"11 Centralina Workforce Development Consortium WDB",W
-37000013,"13 Charlotte/Mecklenburg WDB",W
-37000015,"15 Cumberland County Local Area WDB",W
-37000017,"17 Davidson County Local Area WDB",W
-37000019,"19 Gaston County Local Area WDB",W
-37000021,"21 Greensboro/High Point/Guilford Consortium WDB",W
-37000023,"23 Kerr-Tar Council of Governments WDB",W
-37000025,"25 Lumber River Council of Governments WDB",W
-37000027,"27 Mid-Carolina Local Area Council of Govts WDB",W
-37000029,"29 Mountain Area Service Delivery Area WDB",W
-37000031,"31 Eastern Carolina Job Training Consortium WDB",W
-37000033,"33 Northwest Piedmont Job Training Consortium WDB",W
-37000035,"35 Region C Job Training Consortium WDB",W
-37000037,"37 High Country Council of Governments WDB",W
-37000039,"39 Pee Dee Region Workforce Consortium WDB",W
-37000041,"41 Region L Job Training Consortium WDB",W
-37000043,"43 Region Q Workforce Investment Consortium WDB",W
-37000045,"45 Regional Partnership Local Area WDB",W
-37000047,"47 Southwestern Planning Commission WDB",W
-37000049,"49 Western Piedmont Job Training Consortium WDB",W
+37000001,"Northeastern WDB",W
+37000002,"Cape Fear WDB",W
+37000003,"Capital Area WDB",W
+37000004,"Durham WDB",W
+37000005,"Centralina WDB",W
+37000006,"Charlotte Works",W
+37000007,"Mid-Carolina WDB",W
+37000008,"Piedmont Triad Regional WDB",W
+37000009,"Gaston County WDB",W
+37000010,"Kerr-Tar WDB",W
+37000011,"Lumber River WDB",W
+37000012,"Mountain Area WDB",W
+37000013,"Eastern Carolina WDB",W
+37000014,"Foothills WDB",W
+37000015,"High Country WDB",W
+37000016,"Turning Point WDB",W
+37000017,"Rivers East WDB",W
+37000018,"Southwestern WDB",W
+37000019,"Western Piedmont WDB",W

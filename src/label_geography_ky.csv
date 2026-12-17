@@ -145,13 +145,13 @@ geography,label,geo_level
 2140080,"Richmond-Berea, KY",M
 2143700,"Somerset, KY",M
 2199999,"Nonmetropolitan, nonmicropolitan, KY",M
-2121000A,"A Purchase/Pennyrile WIB",W
-2121000B,"B Lincoln Trail WIB",W
-2121000C,"C Greater Louisville WIB",W
-2121000E,"E Northern Kentucky WIB",W
-2121000F,"F Tenco WIB",W
-2121000G,"G Ekcep WIB",W
-2121000H,"H Cumberlands WIB",W
-2121000I,"I Bluegrass WIB",W
-2121000J,"J Green River WIB",W
-2121000K,"K Barren River WIB",W
+21210001,"West Kentucky LWDA",W
+21210002,"Lincoln Trail LWDA",W
+21210003,"KentuckianaWorks LWDA",W
+21210004,"Northern Kentucky LWDA",W
+21210005,"TENCO LWDA",W
+21210006,"EKCEP LWDA",W
+21210007,"Cumberlands LWDA",W
+21210008,"Bluegrass LWDA",W
+21210009,"Green River LWDA",W
+21210010,"South Central LWDA",W

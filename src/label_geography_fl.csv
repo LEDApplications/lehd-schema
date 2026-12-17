@@ -102,15 +102,9 @@ geography,label,geo_level
 12000004,"CareerSource Gulf Coast",W
 12000005,"CareerSource Capital Region",W
 12000006,"CareerSource North Florida",W
-12000007,"CareerSource Florida Crown",W
 12000008,"CareerSource Northeast Florida",W
-12000009,"CareerSource North Central Florida",W
 12000010,"CareerSource Citrus Levy Marion",W
-12000011,"CareerSource Flagler Volusia",W
 12000012,"CareerSource Central Florida",W
-12000013,"CareerSource Brevard",W
-12000014,"CareerSource Pinellas",W
-12000015,"CareerSource Tampa Bay",W
 12000016,"CareerSource Pasco Hernando",W
 12000017,"CareerSource Polk",W
 12000018,"CareerSource Suncoast",W
@@ -120,3 +114,6 @@ geography,label,geo_level
 12000022,"CareerSource Broward",W
 12000023,"CareerSource South Florida",W
 12000024,"CareerSource Southwest Florida",W
+12000026,"CareerSource North Central Florida",W
+12000027,"CareerSource Brevard Flagler Volusia",W
+12000028,"CareerSource Tampa Bay",W

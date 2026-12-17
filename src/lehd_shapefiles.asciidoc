@@ -28,13 +28,13 @@ New TIGER/Line shapefiles are typically released by the Census Bureau's Geograph
 
 == Sources
 
-Files are derived from https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html[TIGER/Line 2025 shapefiles]:
+Files are derived from https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html[TIGER/Line 2026 shapefiles]:
 
-* https://www2.census.gov/geo/tiger/TIGER2025/STATE/[tl_2025_us_state]
-* https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/[tl_2025_us_county]
-* https://www2.census.gov/geo/tiger/TIGER2025/CBSA/[tl_2025_us_cbsa]
-* https://www2.census.gov/geo/tiger/TIGER2025/PLACE/[tl_2025_(ST)_place]  (for creation of WIA/WIB shapefile)
-* https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/[tl_2025_(ST)_cousub] (for creation of WIA/WIB shapefile)
+* https://www2.census.gov/geo/tiger/TIGER2026/STATE/[tl_2026_us_state]
+* https://www2.census.gov/geo/tiger/TIGER2026/COUNTY/[tl_2026_us_county]
+* https://www2.census.gov/geo/tiger/TIGER2026/CBSA/[tl_2026_us_cbsa]
+* https://www2.census.gov/geo/tiger/TIGER2026/PLACE/[tl_2026_(ST)_place]  (for creation of WIA/WIB shapefile)
+* https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/[tl_2026_(ST)_cousub] (for creation of WIA/WIB shapefile)
 
 == Transformations
 
