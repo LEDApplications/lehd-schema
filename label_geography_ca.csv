@@ -1,0 +1,141 @@
+geography,label,geo_level
+06,"California",S
+06001,"Alameda, CA",C
+06003,"Alpine, CA",C
+06005,"Amador, CA",C
+06007,"Butte, CA",C
+06009,"Calaveras, CA",C
+06011,"Colusa, CA",C
+06013,"Contra Costa, CA",C
+06015,"Del Norte, CA",C
+06017,"El Dorado, CA",C
+06019,"Fresno, CA",C
+06021,"Glenn, CA",C
+06023,"Humboldt, CA",C
+06025,"Imperial, CA",C
+06027,"Inyo, CA",C
+06029,"Kern, CA",C
+06031,"Kings, CA",C
+06033,"Lake, CA",C
+06035,"Lassen, CA",C
+06037,"Los Angeles, CA",C
+06039,"Madera, CA",C
+06041,"Marin, CA",C
+06043,"Mariposa, CA",C
+06045,"Mendocino, CA",C
+06047,"Merced, CA",C
+06049,"Modoc, CA",C
+06051,"Mono, CA",C
+06053,"Monterey, CA",C
+06055,"Napa, CA",C
+06057,"Nevada, CA",C
+06059,"Orange, CA",C
+06061,"Placer, CA",C
+06063,"Plumas, CA",C
+06065,"Riverside, CA",C
+06067,"Sacramento, CA",C
+06069,"San Benito, CA",C
+06071,"San Bernardino, CA",C
+06073,"San Diego, CA",C
+06075,"San Francisco, CA",C
+06077,"San Joaquin, CA",C
+06079,"San Luis Obispo, CA",C
+06081,"San Mateo, CA",C
+06083,"Santa Barbara, CA",C
+06085,"Santa Clara, CA",C
+06087,"Santa Cruz, CA",C
+06089,"Shasta, CA",C
+06091,"Sierra, CA",C
+06093,"Siskiyou, CA",C
+06095,"Solano, CA",C
+06097,"Sonoma, CA",C
+06099,"Stanislaus, CA",C
+06101,"Sutter, CA",C
+06103,"Tehama, CA",C
+06105,"Trinity, CA",C
+06107,"Tulare, CA",C
+06109,"Tuolumne, CA",C
+06111,"Ventura, CA",C
+06113,"Yolo, CA",C
+06115,"Yuba, CA",C
+0612540,"Bakersfield-Delano, CA",M
+0613860,"Bishop, CA",M
+0617020,"Chico, CA",M
+0617340,"Clearlake, CA",M
+0618860,"Crescent City, CA",M
+0620940,"El Centro, CA",M
+0621700,"Eureka-Arcata, CA",M
+0623420,"Fresno, CA",M
+0623820,"Gardnerville Ranchos, NV-CA (CA part)",M
+0625260,"Hanford-Corcoran, CA",M
+0631080,"Los Angeles-Long Beach-Anaheim, CA",M
+0632900,"Merced, CA",M
+0633700,"Modesto, CA",M
+0634900,"Napa, CA",M
+0637100,"Oxnard-Thousand Oaks-Ventura, CA",M
+0639780,"Red Bluff, CA",M
+0639820,"Redding, CA",M
+0640140,"Riverside-San Bernardino-Ontario, CA",M
+0640900,"Sacramento-Roseville-Folsom, CA",M
+0641500,"Salinas, CA",M
+0641740,"San Diego-Chula Vista-Carlsbad, CA",M
+0641860,"San Francisco-Oakland-Fremont, CA",M
+0641940,"San Jose-Sunnyvale-Santa Clara, CA",M
+0642020,"San Luis Obispo-Paso Robles, CA",M
+0642100,"Santa Cruz-Watsonville, CA",M
+0642200,"Santa Maria-Santa Barbara, CA",M
+0642220,"Santa Rosa-Petaluma, CA",M
+0643760,"Sonora, CA",M
+0644700,"Stockton-Lodi, CA",M
+0645000,"Susanville, CA",M
+0646020,"Truckee-Grass Valley, CA",M
+0646380,"Ukiah, CA",M
+0646700,"Vallejo, CA",M
+0647300,"Visalia, CA",M
+0649700,"Yuba City, CA",M
+0699999,"Nonmetropolitan, nonmicropolitan, CA",M
+06000001,"Alameda County WDB",W
+06000003,"Oakland City WDB",W
+06000004,"Mother Lode WDB",W
+06000005,"Golden Sierra WDB",W
+06000007,"North Central Counties WDB",W
+06000008,"Contra Costa County WDB",W
+06000009,"Richmond City WDB",W
+06000011,"Fresno Regional WDB",W
+06000012,"Humboldt County WDB",W
+06000013,"Imperial County WDB",W
+06000014,"Kern-Inyo-Mono WDB",W
+06000015,"Kings County WDB",W
+06000016,"NoRTEC WDB",W
+06000017,"Los Angeles County WDB",W
+06000019,"Foothill WDB",W
+06000020,"Verdugo WDB",W
+06000026,"Long Beach WIN",W
+06000027,"Los Angeles City WDB",W
+06000028,"Madera County WDB",W
+06000029,"Workforce Alliance North Bay (WANB)",W
+06000031,"Prospero WDB",W
+06000032,"Monterey County WDB",W
+06000034,"Orange County WDB",W
+06000035,"Riverside County WDB",W
+06000037,"Sacramento SETA",W
+06000038,"San Benito County WDB",W
+06000040,"San Bernardino County WDB",W
+06000042,"San Diego Workforce Partnership",W
+06000045,"San Francisco OEWD",W
+06000046,"San Joaquin County WorkNet",W
+06000048,"San Luis Obispo County WDB",W
+06000049,"NOVAworks Workforce Board",W
+06000050,"Santa Barbara County WDB",W
+06000051,"Santa Clara County (work2future)",W
+06000053,"Santa Cruz County WDB",W
+06000055,"Solano County WDB",W
+06000056,"Sonoma County WDB",W
+06000057,"Stanislaus County WDB",W
+06000058,"Tulare County WDB",W
+06000059,"Ventura County WDB",W
+06000060,"Yolo County WDB",W
+06000061,"South Bay WIB",W
+06000062,"SELACO WDB",W
+06000072,"Anaheim City WDB",W
+06000073,"Santa Ana City WDB",W
