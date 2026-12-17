@@ -43,5 +43,5 @@ jobs:
         with:
           url: 'https://ledapplications.github.io/lehd-schema/lehd_shapefiles.html'
           honorRobotExclusions: true
-          ignorePatterns: 'https://ledapplications.github.io/lehd-schema/lehd_shp_*.zip,https://www.loc.gov/preservation/digital/formats/fdd/fdd000280.shtml'
+          ignorePatterns: 'https://ledapplications.github.io/lehd-schema/lehd_shp_*.zip,https://www.loc.gov/preservation/digital/formats/fdd/fdd000280.shtml,https://en.wikipedia.org/wiki/Zip_(file_format)'
           recursiveLinks: false
