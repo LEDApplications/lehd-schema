@@ -124,18 +124,8 @@ geography,label,geo_level
 1944740,"Storm Lake, IA",M
 1947940,"Waterloo-Cedar Falls, IA",M
 1999999,"Nonmetropolitan, nonmicropolitan, IA",M
-19190001,"01 Region 1 - Dubuque WIB",W
-19190002,"02 Region 2 - Mason City WIB",W
-19190003,"03 Region 3 & 4 - Spencer WIB",W
-19190005,"05 Region 5 - Fort Dodge WIB",W
-19190006,"06 Region 6 - Marshalltown WIB",W
-19190007,"07 Region 7 - Waterloo WIB",W
-19190008,"08 Region 8 - Carroll WIB",W
-19190009,"09 Region 9 - Davenport WIB",W
-19190010,"10 Region 10 - Cedar Rapids WIB",W
-19190011,"11 Region 11 - Des Moines WIB",W
-19190012,"12 Region 12 - Sioux City WIB",W
-19190013,"13 Region 13 - Council Bluffs WIB",W
-19190014,"14 Region 14 - Creston WIB",W
-19190015,"15 Region 15 - Ottumwa WIB",W
-19190016,"16 Region 16 - Burlington WIB",W
+19190001,"Iowa Plains LWDA",W
+19190002,"Eastern Iowa LWDA",W
+19190003,"Northeast Iowa LWDA",W
+19190004,"Central Iowa LWDA",W
+19190005,"East Central Iowa LWDA",W

@@ -35,15 +35,16 @@ geography,label,geo_level
 2441540,"Salisbury, MD",M
 2447900,"Washington-Arlington-Alexandria, DC-VA-MD-WV (MD part)",M
 2499999,"Nonmetropolitan, nonmicropolitan, MD",M
-24001001,"01 Anne Arundel WIA",W
-24001002,"02 Baltimore County WIA",W
-24001003,"03 Baltimore City WIA",W
-24001004,"04 Frederick WIA",W
-24001005,"05 Lower Shore WIA",W
-24001006,"06 MID-Maryland WIA",W
-24001007,"07 Montgomery WIA",W
-24001008,"08 Prince George's WIA",W
-24001009,"09 Southern Maryland WIA",W
-24001010,"10 Susquehanna WIA",W
-24001011,"11 Upper Shore WIA",W
-24001012,"12 Western Maryland WIA",W
+24001001,"01 Anne Arundel County WDB",W
+24001002,"02 Baltimore County WDB",W
+24001003,"03 Baltimore City WIB",W
+24001004,"04 Caroll County WDB",W
+24001005,"05 Frederick County WDB",W
+24001006,"06 Howard County WDB",W
+24001007,"07 Lower Shore Workforce Alliance",W
+24001008,"08 WorkSource Montgomery",W
+24001009,"09 Prince George's County WDB",W
+24001010,"10 Southern Maryland WDB",W
+24001011,"11 Susquehanna Workforce Network",W
+24001012,"12 Upper Shore WDB",W
+24001013,"13 Western Maryland WIB",W

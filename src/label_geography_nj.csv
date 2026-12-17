@@ -28,20 +28,20 @@ geography,label,geo_level
 3445940,"Trenton-Princeton, NJ",M
 3447220,"Vineland, NJ",M
 3499999,"Nonmetropolitan, nonmicropolitan, NJ",M
-34340001,"01 Atlantic-Cape May WIB",W
-34340002,"02 Bergen WIB",W
-34340003,"03 Burlington WIB",W
-34340004,"04 Camden WIB",W
-34340005,"05 Cumberland-Salem WIB",W
-34340006,"06 Essex WIB",W
-34340007,"07 Gloucester WIB",W
-34340008,"08 Greater Raritan WIB",W
-34340009,"09 Hudson-Jersey City WIB",W
-34340010,"10 Mercer WIB",W
-34340011,"11 Middlesex WIB",W
-34340012,"12 Monmouth WIB",W
-34340013,"13 Morris-Sussex-Warren WIB",W
-34340014,"14 Newark WIB",W
-34340015,"15 Ocean WIB",W
-34340016,"16 Passaic WIB",W
-34340017,"17 Union WIB",W
+34340001,"01 Atlantic County WDB",W
+34340002,"02 Bergen County WDB",W
+34340003,"03 Burlington County WDB",W
+34340004,"04 Camden County WDB",W
+34340005,"05 Cumberland-Salem-Cape May WDB",W
+34340006,"06 Essex County WDB",W
+34340007,"07 Gloucester County WDB",W
+34340008,"08 Greater Raritan WDB",W
+34340009,"09 Hudson-Jersey City WDB",W
+34340010,"10 Mercer County WDB",W
+34340011,"11 Middlesex County WDB",W
+34340012,"12 Monmouth County WDB",W
+34340013,"13 WDB of Northwest New Jersey",W
+34340014,"14 Newark Workforce Development Board",W
+34340015,"15 Ocean County WDB",W
+34340016,"16 Passaic County WDB",W
+34340017,"17 Union County WDB",W

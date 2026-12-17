@@ -82,22 +82,13 @@ geography,label,geo_level
 0844460,"Steamboat Springs, CO",M
 0844540,"Sterling, CO",M
 0899999,"Nonmetropolitan, nonmicropolitan, CO",M
-080800AD,"Adams WIB",W
-080800AR,"Arapahoe/Douglas WIB",W
-080800BO,"Boulder WIB",W
-080800BR,"Broomfield WIB",W
-080800DE,"Denver WIB",W
-080800EA,"Eastern WIB",W
-080800ET,"El Paso/Teller WIB",W
-080800LR,"Larimer WIB",W
-080800ME,"Mesa WIB",W
-080800NW,"Northwest WIB",W
-080800PB,"Pueblo WIB",W
-080800RR,"Rural Resort WIB",W
-080800SC,"South Central WIB",W
-080800SE,"Southeast WIB",W
-080800SW,"Southwest WIB",W
-080800TR,"Jefferson/Tri-County WIB",W
-080800UA,"Upper Arkansas WIB",W
-080800WE,"Western WIB",W
-080800WL,"Weld WIB",W
+08080001,"Adams County Workforce Development Board",W
+08080002,"Arapahoe-Douglas Workforce Development Board",W
+08080003,"Boulder County Workforce Development Board",W
+08080004,"Denver Workforce Development Board",W
+08080005,"Larimer County Economic & Workforce Development",W
+08080006,"Mesa County Workforce Development Board",W
+08080007,"Pikes Peak Workforce Development Board",W
+08080008,"Weld County Workforce Development Board",W
+08080009,"Workforce Colorado Board Jefferson-Clear Creek-Gilpin",W
+08080010,"Workforce Colorado Rural Alliance Workforce Development Board",W

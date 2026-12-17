@@ -123,16 +123,12 @@ geography,label,geo_level
 4746460,"Union City, TN",M
 4749010,"Winchester, TN",M
 4799999,"Nonmetropolitan, nonmicropolitan, TN",M
-47LWIA01,"01 Local Workforce Investment Area",W
-47LWIA02,"02 Local Workforce Investment Area",W
-47LWIA03,"03 Local Workforce Investment Area",W
-47LWIA04,"04 Local Workforce Investment Area",W
-47LWIA05,"05 Local Workforce Investment Area",W
-47LWIA06,"06 Local Workforce Investment Area",W
-47LWIA07,"07 Local Workforce Investment Area",W
-47LWIA08,"08 Local Workforce Investment Area",W
-47LWIA09,"09 Local Workforce Investment Area",W
-47LWIA10,"10 Local Workforce Investment Area",W
-47LWIA11,"11 Local Workforce Investment Area",W
-47LWIA12,"12 Local Workforce Investment Area",W
-47LWIA13,"13 Local Workforce Investment Area",W
+47000001,"East Tennessee WDB",W
+47000002,"Greater Memphis WDB",W
+47000003,"Northeast Tennessee WDB",W
+47000004,"Northern Middle Tennessee WDB",W
+47000005,"Northwest Tennessee WDB",W
+47000006,"Southeast Tennessee WDB",W
+47000007,"Southern Middle Tennessee WDB",W
+47000008,"Southwest Tennessee WDB",W
+47000009,"Upper Cumberland Local WDB",W
